@@ -1,0 +1,17 @@
+slprj/
+*.slxc
+*.asv
+*.m~
+*.slx.*
+*.autosave
+*_grt_rtw/
+*_ert_rtw/
+codegen/
+cache/
+work/
+.DS_Store
+Thumbs.db
+*.log
+*.mat
+!M301_gru_runtime.mat
+
